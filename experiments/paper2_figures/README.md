@@ -30,7 +30,7 @@ The candidates are 168 Gaussians on a 0.25-cell lattice up to 3 cells, plus 30 c
 ## Fig. 3: coupling and shape (model)
 Modes (m_x, 1), v_b = 0.8, γ compared with the same model on a 64× finer mesh.
 - Unfiltered, the paper's protected mode (12,1) already grows at about 0.60 of the fine-mesh rate (0.1175 against 0.195). TSC gives 0.21 and the WarpX-like coupling (energy-conserving, fd2) gives 0.76. The paper's tolerance is relative to the unfiltered grid rate, so this does not contradict it, but a reviewer may ask about it.
-- A single 1-2-1 pass removes the growth of m_x = 12 in both couplings and moves m_x ≥ 9 outside 5%.
+- A single 1-2-1 pass removes the growth of m_x = 12 in both couplings. With the paper's coupling it moves every mode from m_x = 7 up (matched) or m_x = 8 up (density only) outside 5%. Unfiltered, the first mode outside 5% is m_x = 10.
 - For k_y = 0 modes, TSC with energy-conserving fd2 agrees with CIC with momentum-conserving spectral to within 5e-5 in γ/γ_V. In 1D, sinc²(qΔ/2) q² = (2 sin(kΔ/2)/Δ)² for every alias, so the principal terms are identical. The equivalence does not survive in 2D: for (12,1) the ratios are 0.50 and 0.60.
 
 ## Fig. 4: Debye-resolution window (model)
