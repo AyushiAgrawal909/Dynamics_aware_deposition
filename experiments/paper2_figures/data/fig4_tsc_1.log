@@ -1,0 +1,5 @@
+tsc 0.06 smin=0.617 gmax=0.0069 m=23 {'sigma_max_k0.3': None, 'sigma_max_k0.5': None}
+tsc 0.1 smin=0.225 gmax=0.0015 m=16 {'sigma_max_k0.3': None, 'sigma_max_k0.5': None}
+tsc 0.15 smin=0.000 gmax=0.0001 m=11 {'sigma_max_k0.3': np.float64(0.10281915013203441), 'sigma_max_k0.5': None}
+tsc 0.25 smin=0.000 gmax=0.0000 m=6 {'sigma_max_k0.3': np.float64(0.12722146214153), 'sigma_max_k0.5': np.float64(0.1481801748224432)}
+tsc 0.35 smin=0.000 gmax=0.0000 m=4 {'sigma_max_k0.3': np.float64(0.15877476875257085), 'sigma_max_k0.5': np.float64(0.17921856705204606)}

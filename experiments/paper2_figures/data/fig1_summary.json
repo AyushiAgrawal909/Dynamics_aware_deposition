@@ -1,0 +1,51 @@
+{
+ "density": {
+  "spearman_all": 0.9774708027137688,
+  "spearman_admissible": 1.0,
+  "n": 198,
+  "n_adm": 11,
+  "pick_ref": "cic+binomial(p=4,n=8)",
+  "pick_model": "cic+binomial(p=4,n=8)",
+  "pick_reduction_measured": 0.7604271210220352,
+  "pick_reduction_model": 0.7343669651851614
+ },
+ "field": {
+  "spearman_all": 0.9201297983534037,
+  "spearman_admissible": 1.0,
+  "n": 198,
+  "n_adm": 11,
+  "pick_ref": "cic+binomial(p=4,n=8)",
+  "pick_model": "cic+binomial(p=4,n=8)",
+  "pick_reduction_measured": 0.36670908330245033,
+  "pick_reduction_model": 0.13205630771044685
+ },
+ "spectrum": {
+  "k_dx": [
+   0.125,
+   0.275,
+   0.425,
+   0.625,
+   0.875,
+   1.25,
+   1.75,
+   2.25,
+   2.75,
+   3.3,
+   4.05
+  ],
+  "measured_over_model": [
+   0.020535329789821328,
+   0.10764082810470912,
+   0.09990642957894211,
+   0.42496068047116775,
+   0.30954121762266656,
+   0.3184919660698824,
+   0.25599733393566354,
+   0.3422851741990044,
+   0.45680672763347063,
+   0.5695780407076276,
+   0.6728962608049636
+  ],
+  "total_ratio": 0.36102865547163276
+ }
+}

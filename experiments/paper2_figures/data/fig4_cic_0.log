@@ -1,0 +1,5 @@
+cic 0.04 smin=1.484 gmax=0.0278 m=28 {'sigma_max_k0.3': None, 'sigma_max_k0.5': None}
+cic 0.08 smin=1.195 gmax=0.0307 m=22 {'sigma_max_k0.3': None, 'sigma_max_k0.5': None}
+cic 0.12 smin=0.938 gmax=0.0142 m=17 {'sigma_max_k0.3': np.float64(0.06817602557208072), 'sigma_max_k0.5': None}
+cic 0.2 smin=0.151 gmax=0.0011 m=10 {'sigma_max_k0.3': np.float64(0.09129370852445254), 'sigma_max_k0.5': np.float64(0.11190411967501653)}
+cic 0.3 smin=0.000 gmax=0.0001 m=6 {'sigma_max_k0.3': np.float64(0.1325501323468885), 'sigma_max_k0.5': np.float64(0.145000705595634)}

@@ -1,0 +1,8 @@
+CIC, momentum, spectral (paper) 0 11
+TSC, momentum, spectral 0 11
+CIC, energy-conserving, fd2 (WarpX-like) 0 11
+TSC, energy-conserving, fd2 0 11
+CIC, momentum, spectral (paper) 1 11
+TSC, momentum, spectral 1 11
+CIC, energy-conserving, fd2 (WarpX-like) 1 11
+TSC, energy-conserving, fd2 1 11

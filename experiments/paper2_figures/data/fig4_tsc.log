@@ -1,0 +1,2 @@
+tsc 0.04 smin={0.001: np.float64(0.5141557204780567), 0.0001: np.float64(0.6989051848617137)} gmax=0.0087 check=2.91e-03 {'sigma_max_k0.3': None, 'sigma_max_k0.5': None}
+tsc 0.06 smin={0.001: np.float64(0.5929714963265253), 0.0001: np.float64(1.0873226233290352)} gmax=0.0069 check=1.06e-03 {'sigma_max_k0.3': None, 'sigma_max_k0.5': None}
